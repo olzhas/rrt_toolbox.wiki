@@ -1,11 +1,11 @@
 Welcome to the rrt_toolbox wiki!
 
-== MATLAB implementation of RRT, RRT* and RRT*FN algorithms.
+# MATLAB implementation of RRT, RRT* and RRT*FN algorithms.
 
 
-=== What is RRT, RRT* and RRT*FN
+# What is RRT, RRT* and RRT*FN
 
-* [[Rapidly-Exploring%20Random%20Tree%20(RRT)|Rapidly-Exploring Random Tree (RRT)]] is a sampling-based algorithm for
+* [[Rapidly-Exploring Random Tree (RRT)|Rapidly-Exploring Random Tree (RRT)]] is a sampling-based algorithm for
 solving path planning problem. RRT provides feasable solution
 if time of RRT tends to infinity.
 
@@ -16,7 +16,7 @@ which is an probabilistically optimal variant of RRT. RRT* converges to the opti
 RRT*FN inherents asymptotical convergence to the optimal solution,
 however RRT*FN implements it using less memory.
 
-=== How to use
+## How to use
 The original package contains 3 files containing algorithm
 
 * rrt.m
@@ -33,15 +33,14 @@ One can add other additional models implementing all methods mentioned in
 rrt.m, rrt_star.m, rrt_star_fn.m
 
 
-== Citation
+## Citation
 If you use RRT*FN Toolbox for MATLAB in your research, we kindly ask you to include the following citation in your publications:
 
 Olzhas Adiyatov and Huseyin Atakan Varol. Rapidly-exploring random tree based memory efficient motion
-planning. //In Mechatronics and Automation (ICMA), 2013 IEEE International Conference on//, pages 354–359,
+planning. _In Mechatronics and Automation (ICMA), 2013 IEEE International Conference on_, pages 354–359,
 2013. DOI: http://dx.doi.org/10.1109/ICMA.2013.6617944  
 
-{{{
-
+```
 @INPROCEEDINGS{6617944, 
     author={Adiyatov, O. and Varol, H.A.}, 
     booktitle={Mechatronics and Automation (ICMA), 2013 IEEE International Conference on}, 
@@ -55,9 +54,9 @@ planning. //In Mechatronics and Automation (ICMA), 2013 IEEE International Confe
     Convergence;Manipulators;Memory management;Planning;Trajectory;
     Motion Planning;Path Planning;Rapidly-Exploring Random Trees;Redundant Manipulators}, 
     doi={10.1109/ICMA.2013.6617944},}
-}}}
+```
 
-=== Authors
+###  Authors
 * Olzhas Adiyatov oadiyatov[at]nu.edu.kz
 * Atakan Varol
 
@@ -67,13 +66,13 @@ planning. //In Mechatronics and Automation (ICMA), 2013 IEEE International Confe
 
 [[http://arms.nu.edu.kz/research/matlab-toolbox-rrt-based-algorithms]]
 
-== Installation
+## Installation
 unzip the file in your favorite directory and you're ready to play with tool-set.
 
-== Documentation
+## Documentation
 [[Documentation|Documentation]]
-== Download
+## Download
 
 https://bitbucket.org/olzhas/rrt_star_fn/get/master.zip
 
-[[License%20information|License information]]
+[[License information|License information]]
