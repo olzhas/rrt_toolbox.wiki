@@ -1,20 +1,17 @@
-Welcome to the rrt_toolbox wiki!
+## MATLAB implementation of RRT, RRT\* and RRT\*FN algorithms.
 
-## MATLAB implementation of RRT, RRT* and RRT*FN algorithms.
-
-
-## What is RRT, RRT* and RRT*FN
+## What is RRT, RRT\* and RRT\*FN
 
 * [[Rapidly-Exploring Random Tree (RRT)|Rapidly-Exploring Random Tree (RRT)]] is a sampling-based algorithm for
 solving path planning problem. RRT provides feasable solution
 if time of RRT tends to infinity.
 
-* RRT* is a sampling-based algorithm for solving motion planning problem,
-which is an probabilistically optimal variant of RRT. RRT* converges to the optimal solution asymptotically.
+* RRT\* is a sampling-based algorithm for solving motion planning problem,
+which is an probabilistically optimal variant of RRT. RRT\* converges to the optimal solution asymptotically.
 
-* RRT*FN is a sampling-based algorithm based on RRT*.
-RRT*FN inherents asymptotical convergence to the optimal solution,
-however RRT*FN implements it using less memory.
+* RRT\*FN is a sampling-based algorithm based on RRT\*.
+RRT\*FN inherents asymptotical convergence to the optimal solution,
+however RRT\*FN implements it using less memory.
 
 ## How to use
 The original package contains 3 files containing algorithm
