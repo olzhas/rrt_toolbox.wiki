@@ -1,9 +1,9 @@
 Welcome to the rrt_toolbox wiki!
 
-# MATLAB implementation of RRT, RRT* and RRT*FN algorithms.
+## MATLAB implementation of RRT, RRT* and RRT*FN algorithms.
 
 
-# What is RRT, RRT* and RRT*FN
+## What is RRT, RRT* and RRT*FN
 
 * [[Rapidly-Exploring Random Tree (RRT)|Rapidly-Exploring Random Tree (RRT)]] is a sampling-based algorithm for
 solving path planning problem. RRT provides feasable solution
@@ -33,7 +33,7 @@ One can add other additional models implementing all methods mentioned in
 rrt.m, rrt_star.m, rrt_star_fn.m
 
 
-## Citation
+### Citation
 If you use RRT*FN Toolbox for MATLAB in your research, we kindly ask you to include the following citation in your publications:
 
 Olzhas Adiyatov and Huseyin Atakan Varol. Rapidly-exploring random tree based memory efficient motion
@@ -66,12 +66,12 @@ planning. _In Mechatronics and Automation (ICMA), 2013 IEEE International Confer
 
 [[http://arms.nu.edu.kz/research/matlab-toolbox-rrt-based-algorithms]]
 
-## Installation
+### Installation
 unzip the file in your favorite directory and you're ready to play with tool-set.
 
-## Documentation
+### Documentation
 [[Documentation|Documentation]]
-## Download
+### Download
 
 https://bitbucket.org/olzhas/rrt_star_fn/get/master.zip
 
