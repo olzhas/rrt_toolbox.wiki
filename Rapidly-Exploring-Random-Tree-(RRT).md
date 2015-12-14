@@ -7,4 +7,4 @@ Next goes the brief explanation of the workflow of RRT algorithm.
 ![RRT pseudo code](https://dl.dropboxusercontent.com/s/iv4i62hi51smr2e/Rrt_pseudo.png)
 
 Firstly, we initialize the tree. Then we add the initial configuration.  
-<iframe  title="YouTube video player" width="480" height="390" src="http://www.youtube.com/watch?v=qFc6g9KrnOk?autoplay=1" frameborder="0" allowfullscreen></iframe>
+[RRT Brief Explanation (YouTube)](http://www.youtube.com/watch?v=qFc6g9KrnOk?autoplay=1)
