@@ -7,3 +7,5 @@ Next goes the brief explanation of the workflow of RRT algorithm.
 ![RRT pseudo code](https://dl.dropboxusercontent.com/s/iv4i62hi51smr2e/Rrt_pseudo.png)
 
 Firstly, we initialize the tree. Then we add the initial configuration.  
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qFc6g9KrnOk" frameborder="0" allowfullscreen></iframe>
