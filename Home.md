@@ -42,16 +42,6 @@ planning. _In Mechatronics and Automation (ICMA), 2013 IEEE International Confer
 
 (c) 2013
 
-
-
 [[http://arms.nu.edu.kz/research/matlab-toolbox-rrt-based-algorithms]]
-
-
-
-### Documentation
-[[Documentation|Documentation]]
-### Download
-
-https://bitbucket.org/olzhas/rrt_star_fn/get/master.zip
 
 [[License information|License information]]
