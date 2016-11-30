@@ -21,3 +21,6 @@ problems for simple 2D mobile robot model and nDOF Redundant Manipulator
 
 One can add other additional models implementing all methods mentioned in
 rrt.m, rrt_star.m, rrt_star_fn.m
+
+### Installation
+unzip the file in your favorite directory and you're ready to play with tool-set.
