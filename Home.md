@@ -46,8 +46,7 @@ planning. _In Mechatronics and Automation (ICMA), 2013 IEEE International Confer
 
 [[http://arms.nu.edu.kz/research/matlab-toolbox-rrt-based-algorithms]]
 
-### Installation
-unzip the file in your favorite directory and you're ready to play with tool-set.
+
 
 ### Documentation
 [[Documentation|Documentation]]
